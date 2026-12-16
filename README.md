@@ -1,9 +1,9 @@
 # Pilates pre-order site
 
-Waitlist page for the Pilates-at-home kit. **Mat & Muse** is a working name: change it in `index.html` and `privacy.html`.
+Waitlist page for the Pilates-at-home kit. **Mat & Muse** is a working name: change it in `public/index.html` and `public/privacy.html`.
 Temporarily served on wardrobery.com; it moves to its own domain later.
 
-- Static page: `index.html`, `styles.css`, `main.js`, `privacy.html`
+- Static page: `public/` (index, styles, script, privacy)
 - Sign-ups: `functions/api/signup.js` saves each one to the Cloudflare KV namespace `SIGNUPS`
 - Export: open `/api/export?token=<EXPORT_TOKEN>` to download every sign-up as CSV
 - Meta Pixel: set `META_PIXEL_ID` at the top of `main.js`
@@ -13,11 +13,11 @@ Temporarily served on wardrobery.com; it moves to its own domain later.
 
 ```sh
 echo "EXPORT_TOKEN=local-test-token" > .dev.vars
-npx wrangler pages dev .
+npx wrangler pages dev
 ```
 
 ## Deploy
 
 ```sh
-npx wrangler pages deploy .
+npx wrangler pages deploy
 ```
