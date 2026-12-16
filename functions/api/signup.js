@@ -2,10 +2,26 @@
 const FIELDS = { name: 80, email: 120, phone: 20, city: 60, experience: 40, price: 40,
   utm_source: 100, utm_medium: 100, utm_campaign: 150, utm_content: 150, utm_term: 100, fbclid: 300, page: 100 };
 
-const json = (body, status = 200) =>
-  new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json" } });
+// Pages allowed to send sign-ups here (the page itself is served by GitHub Pages).
+const ORIGINS = ["https://wardrobery.com", "https://www.wardrobery.com", "https://ashita-bansal.github.io",
+  "http://localhost:8788"];
+
+
+function corsFor(request) {
+  const origin = request.headers.get("origin") || "";
+  const ok = ORIGINS.includes(origin) || /^https:\/\/([a-z0-9-]+\.)?pilates-site-76o\.pages\.dev$/.test(origin);
+  return ok ? { "access-control-allow-origin": origin, "access-control-allow-methods": "POST, OPTIONS",
+    "access-control-allow-headers": "content-type", "access-control-max-age": "86400", vary: "origin" } : {};
+}
+
+export async function onRequestOptions({ request }) {
+  return new Response(null, { status: 204, headers: corsFor(request) });
+}
 
 export async function onRequestPost({ request, env }) {
+  const cors = corsFor(request);
+  const json = (body, status = 200) =>
+    new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json", ...cors } });
   if (!env.SIGNUPS) return json({ error: "Sign-ups are not set up yet." }, 503);
 
   let input;

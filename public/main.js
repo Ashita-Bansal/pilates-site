@@ -1,5 +1,7 @@
 // Meta Pixel: paste the pixel ID here once the ad account exists. Empty = no tracking.
 const META_PIXEL_ID = "";
+// Sign-ups are saved by a small Cloudflare service; the page itself is hosted on GitHub Pages.
+const API = location.hostname.endsWith("pages.dev") || location.hostname === "localhost" ? "" : "https://pilates-site-76o.pages.dev";
 
 (function () {
   // Keep ad-campaign tags (utm_*, fbclid) from the landing URL so each sign-up records where it came from.
@@ -33,7 +35,7 @@ const META_PIXEL_ID = "";
     btn.disabled = true;
     btn.textContent = "Saving…";
     try {
-      const res = await fetch("/api/signup", {
+      const res = await fetch(API + "/api/signup", {
         method: "POST",
         headers: { "content-type": "application/json" },
         body: JSON.stringify({ ...data, ...JSON.parse(sessionStorage.getItem("tags") || "{}"), page: location.pathname }),
