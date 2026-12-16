@@ -1,6 +1,6 @@
 // POST /api/signup — saves one waitlist sign-up into the SIGNUPS KV namespace.
 const FIELDS = { name: 80, email: 120, phone: 20, city: 60, experience: 40, price: 40,
-  utm_source: 100, utm_medium: 100, utm_campaign: 150, utm_content: 150, utm_term: 100, fbclid: 300, page: 100 };
+  utm_source: 100, utm_medium: 100, utm_campaign: 150, utm_content: 150, utm_term: 100, fbclid: 300, page: 100, source_form: 20 };
 
 // Pages allowed to send sign-ups here (the page itself is served by GitHub Pages).
 const ORIGINS = ["https://wardrobery.com", "https://www.wardrobery.com", "https://ashita-bansal.github.io",
@@ -35,12 +35,23 @@ export async function onRequestPost({ request, env }) {
     row[k] = typeof input[k] === "string" ? input[k].trim().slice(0, max) : "";
   }
   row.email = row.email.toLowerCase();
-  if (!row.name) return json({ error: "Please add your name." }, 400);
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(row.email)) return json({ error: "Please check your email address." }, 400);
   if (input.consent !== true) return json({ error: "Please tick the consent box." }, 400);
 
   const key = "signup:" + row.email;
-  if (await env.SIGNUPS.get(key)) return json({ ok: true, duplicate: true });
+  const existing = await env.SIGNUPS.get(key, "json");
+  if (existing) {
+    // Step 2 adds optional details. It only fills blanks, so nobody can overwrite another person's answers.
+    if (input.update === true) {
+      let changed = false;
+      for (const k of ["name", "phone", "city", "experience", "price"]) {
+        if (row[k] && !existing[k]) { existing[k] = row[k]; changed = true; }
+      }
+      if (changed) { existing.updated_at = new Date().toISOString(); await env.SIGNUPS.put(key, JSON.stringify(existing)); }
+      return json({ ok: true });
+    }
+    return json({ ok: true, duplicate: true });
+  }
 
   row.consent = true;
   row.created_at = new Date().toISOString();

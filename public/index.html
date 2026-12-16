@@ -4,10 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Saanjh Pilates · Pilates at home, made easy</title>
-  <meta name="description" content="A beautiful Pilates kit and a 21-day guided plan you can follow at home. Join the founding list for first access and the launch price.">
-  <meta property="og:title" content="Saanjh Pilates · Pilates at home, made easy">
-  <meta property="og:description" content="A Pilates kit + a 21-day guided plan. 20 minutes a day, at home. Join the founding list.">
+  <meta name="description" content="A Pilates kit and a 21-day video plan you can follow at home, 20 minutes a day. Join the founding list for first access and the launch price.">
+  <meta property="og:title" content="Saanjh Pilates · Your studio, in a box">
+  <meta property="og:description" content="A Pilates kit + a 21-day video plan. 20 minutes a day, at home. Join the founding list.">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://wardrobery.com/images/hero.jpg">
+  <meta name="theme-color" content="#fbf6f2">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -15,21 +17,41 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='none' stroke='%23c9867a' stroke-width='12'/></svg>">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="nav">
     <a class="logo" href="./">Saanjh <em>Pilates</em></a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#how">How it works</a>
+      <a href="#box">The kit</a>
+      <a href="#plan">The plan</a>
+      <a href="#faq">FAQ</a>
+    </nav>
     <a class="btn btn-small" href="#join">Join the list</a>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero">
       <div class="hero-copy">
         <p class="eyebrow">Pilates at home · Launching soon in India</p>
         <h1>Your studio,<br><em>in a box.</em></h1>
-        <p class="lead">A beautiful Pilates kit and a 21-day plan that tells you exactly what to do each day. Twenty minutes, your living room, no studio fees.</p>
-        <div class="hero-cta">
-          <a class="btn" href="#join">Reserve my kit</a>
-          <span class="fine">Free to join · No payment now</span>
+        <p class="lead">A Pilates kit and a 21-day video plan that tells you exactly what to do each day. Twenty minutes, your living room, no class timings.</p>
+
+        <form id="quick" class="quick" novalidate>
+          <label class="sr-only" for="quick-email">Email address</label>
+          <input id="quick-email" name="email" type="email" autocomplete="email" placeholder="Your email" required maxlength="120">
+          <input class="hp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn" type="submit">Reserve my kit</button>
+          <p class="quick-note">Free, no payment now. By joining you agree to hear about the launch by email, as in our <a href="privacy.html">privacy notice</a>.</p>
+          <p class="msg" role="status" aria-live="polite"></p>
+        </form>
+        <div class="quick-done" hidden>
+          <span class="tick-burst" aria-hidden="true"></span>
+          <div>
+            <p class="done-title">You're on the founding list.</p>
+            <p>One more step, optional: <a href="#join">tell us what you'd like from the kit</a>. It takes 30 seconds.</p>
+          </div>
         </div>
+
         <ul class="ticks">
           <li>Made for complete beginners</li>
           <li>Videos led by a certified instructor</li>
@@ -38,56 +60,81 @@
       </div>
       <div class="hero-art">
         <img class="photo photo-hero" src="images/hero.jpg" width="1600" height="1067" alt="Woman holding a Pilates boat pose on a mat in a bright room" fetchpriority="high">
+        <div class="chip chip-day" aria-hidden="true">
+          <span class="chip-dot"></span>
+          <div><b>Day 1 · 15 min</b><span>Breathing and posture</span></div>
+        </div>
+        <div class="chip chip-kit" aria-hidden="true"><b>6 pieces</b><span>in every kit</span></div>
       </div>
     </section>
 
-    <section class="band">
-      <p>Pilates studios are booming in Mumbai, Bengaluru and Delhi. We're bringing it home, for a fraction of a monthly membership.</p>
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>No studio fees</span><span>No class timings</span><span>No one watching</span><span>20 minutes a day</span><span>Made for beginners</span><span>Your living room</span>
+        <span>No studio fees</span><span>No class timings</span><span>No one watching</span><span>20 minutes a day</span><span>Made for beginners</span><span>Your living room</span>
+      </div>
+    </div>
+
+    <section class="section" id="how">
+      <p class="eyebrow reveal">How it works</p>
+      <h2 class="reveal">Three steps. No studio.</h2>
+      <ol class="steps">
+        <li class="step reveal"><span class="num">1</span><h3>Reserve your kit</h3><p>Join the founding list. You get first access and the launch price before anyone else.</p></li>
+        <li class="step reveal"><span class="num">2</span><h3>Your box arrives</h3><p>Mat, ring, ball, bands, sliders and grip socks, packed in a tote you'll actually use.</p></li>
+        <li class="step reveal"><span class="num">3</span><h3>Press play</h3><p>Open the day's video and follow along. Day 1 is 15 minutes of breathing and posture.</p></li>
+      </ol>
+    </section>
+
+    <section class="story">
+      <div class="story-inner reveal">
+        <p class="story-word" lang="hi">सांझ</p>
+        <p class="story-text"><b>Saanjh</b> means dusk: the quiet part of the day after work, before dinner. That's the twenty minutes this plan is built for. Lights low, phone propped up, nobody watching.</p>
+      </div>
     </section>
 
     <section class="section" id="box">
-      <p class="eyebrow">What's in the box</p>
-      <h2>Everything you need. Nothing you don't.</h2>
+      <p class="eyebrow reveal">What's in the box</p>
+      <h2 class="reveal">Everything you need. Nothing you don't.</h2>
       <div class="grid">
-        <div class="card"><img class="card-img" src="images/kit-mat.jpg" width="900" height="700" alt="Two rolled exercise mats standing against a wall" loading="lazy"><h3>Non-slip mat</h3><p>Thick, soft and easy on the knees. Rolls up behind the sofa.</p></div>
-        <div class="card"><img class="card-img" src="images/kit-ring.jpg" width="900" height="700" alt="Hands holding a Pilates ring" loading="lazy"><h3>Pilates ring</h3><p>The classic tool for inner thighs, arms and posture.</p></div>
-        <div class="card"><img class="card-img" src="images/kit-ball.jpg" width="900" height="700" alt="Hand resting on a small exercise ball" loading="lazy"><h3>Mini ball</h3><p>For core work, balance and a deeper stretch.</p></div>
-        <div class="card"><img class="card-img" src="images/kit-bands.jpg" width="900" height="700" alt="Resistance band and dumbbells on a wooden floor" loading="lazy"><h3>Resistance bands</h3><p>Three levels, so the plan grows with you.</p></div>
-        <div class="card"><img class="card-img" src="images/kit-sliders.jpg" width="900" height="700" alt="Woman holding a plank on a mat at home" loading="lazy"><h3>Core sliders</h3><p>Turn any floor into a reformer-style workout.</p></div>
-        <div class="card"><img class="card-img" src="images/kit-socks.jpg" width="900" height="700" alt="Feet in white grip socks" loading="lazy"><h3>Grip socks + tote</h3><p>Because the cute part matters too.</p></div>
+        <div class="card reveal"><img class="card-img" src="images/kit-mat.jpg" width="900" height="700" alt="Two rolled exercise mats standing against a wall" loading="lazy"><h3>Non-slip mat</h3><p>Thick, soft and easy on the knees. Rolls up behind the sofa.</p></div>
+        <div class="card reveal"><img class="card-img" src="images/kit-ring.jpg" width="900" height="700" alt="Hands holding a Pilates ring" loading="lazy"><h3>Pilates ring</h3><p>The classic tool for inner thighs, arms and posture.</p></div>
+        <div class="card reveal"><img class="card-img" src="images/kit-ball.jpg" width="900" height="700" alt="Hand resting on a small exercise ball" loading="lazy"><h3>Mini ball</h3><p>For core work, balance and a deeper stretch.</p></div>
+        <div class="card reveal"><img class="card-img" src="images/kit-bands.jpg" width="900" height="700" alt="Resistance band and dumbbells on a wooden floor" loading="lazy"><h3>Resistance bands</h3><p>Three levels, so the plan grows with you.</p></div>
+        <div class="card reveal"><img class="card-img" src="images/kit-sliders.jpg" width="900" height="700" alt="Woman holding a plank on a mat at home" loading="lazy"><h3>Core sliders</h3><p>Turn any floor into a reformer-style workout.</p></div>
+        <div class="card reveal"><img class="card-img" src="images/kit-socks.jpg" width="720" height="560" alt="Feet in white grip socks" loading="lazy"><h3>Grip socks + tote</h3><p>Because the cute part matters too.</p></div>
       </div>
-      <p class="fine center">Planned kit. Final contents may change before launch, and the list hears about it first.</p>
+      <p class="fine center">Planned kit, shown in lifestyle photos. Final contents may change before launch, and the list hears about it first.</p>
     </section>
 
     <section class="section alt" id="plan">
-      <p class="eyebrow">The 21-day plan</p>
-      <h2>Open the box. Press play. That's it.</h2>
-      <p class="lead center">Every kit comes with a day-by-day video plan. You never have to wonder what to do next.</p>
+      <p class="eyebrow reveal">The 21-day plan</p>
+      <h2 class="reveal">Open the box. Press play. That's it.</h2>
+      <p class="lead center reveal">Every kit comes with a day-by-day video plan. You never have to wonder what to do next.</p>
       <div class="plan-body">
-      <img class="photo photo-tall" src="images/laptop.jpg" width="1000" height="1500" alt="Woman on a mat following a workout video on her laptop" loading="lazy">
-      <div class="weeks">
-        <div class="week">
-          <span class="wk">Week 1</span>
-          <h3>Find your core</h3>
-          <ul><li><b>Day 1</b> Breathing and posture, 15 min</li><li><b>Day 2</b> Mat basics, 18 min</li><li><b>Day 3</b> Ring: legs and glutes, 20 min</li><li>…</li></ul>
+        <img class="photo photo-tall reveal" src="images/laptop.jpg" width="1000" height="1500" alt="Woman on a mat following a workout video on her laptop" loading="lazy">
+        <div class="weeks">
+          <div class="week reveal">
+            <span class="wk">Week 1</span>
+            <h3>Find your core</h3>
+            <ul><li><b>Day 1</b> Breathing and posture, 15 min</li><li><b>Day 2</b> Mat basics, 18 min</li><li><b>Day 3</b> Ring: legs and glutes, 20 min</li><li>…</li></ul>
+          </div>
+          <div class="week reveal">
+            <span class="wk">Week 2</span>
+            <h3>Build strength</h3>
+            <ul><li>Bands for arms and back</li><li>Slider core series</li><li>Ball balance work</li><li>…</li></ul>
+          </div>
+          <div class="week reveal">
+            <span class="wk">Week 3</span>
+            <h3>Flow</h3>
+            <ul><li>Full-body flows</li><li>Longer holds, smoother moves</li><li>Your day-21 routine to keep</li><li>…</li></ul>
+          </div>
         </div>
-        <div class="week">
-          <span class="wk">Week 2</span>
-          <h3>Build strength</h3>
-          <ul><li>Bands for arms and back</li><li>Slider core series</li><li>Ball balance work</li><li>…</li></ul>
-        </div>
-        <div class="week">
-          <span class="wk">Week 3</span>
-          <h3>Flow</h3>
-          <ul><li>Full-body flows</li><li>Longer holds, smoother moves</li><li>Your day-21 routine to keep</li><li>…</li></ul>
-        </div>
-      </div>
       </div>
     </section>
 
     <section class="section join" id="join">
       <div class="join-copy">
-        <img class="photo photo-join" src="images/stretch.jpg" width="1600" height="1066" alt="Woman stretching on a mat at home in warm evening light" loading="lazy">
+        <img class="photo photo-join reveal" src="images/stretch.jpg" width="1600" height="1066" alt="Woman stretching on a mat at home in warm evening light" loading="lazy">
         <p class="eyebrow">Founding list</p>
         <h2>Be first in line.</h2>
         <p>The first kits will be a small batch. People on the founding list get:</p>
@@ -100,8 +147,10 @@
       </div>
 
       <form id="signup" class="form" novalidate>
-        <label>Your name<input name="name" autocomplete="name" required maxlength="80"></label>
-        <label>Email<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+        <p class="form-title" data-new="Reserve your spot" data-more="Help us shape your kit">Reserve your spot</p>
+        <p class="form-sub" data-new="Takes 30 seconds." data-more="All optional. It tells us what to make.">Takes 30 seconds.</p>
+        <label class="f-email">Email<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
+        <label>Your name<input name="name" autocomplete="name" maxlength="80"></label>
         <label><span>WhatsApp number <span class="opt">(optional)</span></span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="+91"></label>
         <label>City<input name="city" autocomplete="address-level2" maxlength="60"></label>
         <label>Have you tried Pilates?
@@ -123,7 +172,7 @@
           </select>
         </label>
         <input class="hp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <label class="check"><input type="checkbox" name="consent" required><span>I agree to be contacted about the launch by email or WhatsApp, as set out in the <a href="privacy.html">privacy notice</a>.</span></label>
+        <label class="check f-consent"><input type="checkbox" name="consent"><span>I agree to be contacted about the launch by email or WhatsApp, as set out in the <a href="privacy.html">privacy notice</a>.</span></label>
         <button class="btn" type="submit">Reserve my spot</button>
         <p class="msg" role="status" aria-live="polite"></p>
       </form>
@@ -131,13 +180,16 @@
 
     <section class="section" id="faq">
       <h2>Questions</h2>
-      <details><summary>When will kits ship?</summary><p>We're finalising the kit and filming the plan now. People on the list hear the date first.</p></details>
+      <details><summary>When will kits ship?</summary><p>We're finalising the kit and the plan. People on the list hear the date first.</p></details>
       <details><summary>How much will it cost?</summary><p>The price is announced to the founding list before anyone else, at a launch discount.</p></details>
       <details><summary>I've never done Pilates. Is this for me?</summary><p>Yes. Day 1 starts with breathing and posture, and every move is shown slowly with easier options.</p></details>
+      <details><summary>Do I need a big room?</summary><p>No. If you can unroll a mat, you have enough space.</p></details>
       <details><summary>Do I pay anything now?</summary><p>No. Joining the list is free and doesn't commit you to buy.</p></details>
       <details><summary>I have an injury, I'm pregnant or I've just had a baby.</summary><p>Please check with your doctor before starting any new exercise plan.</p></details>
     </section>
   </main>
+
+  <a class="sticky-cta btn" href="#join" aria-hidden="true" tabindex="-1">Reserve my kit · Free</a>
 
   <footer class="footer">
     <a class="logo" href="./">Saanjh <em>Pilates</em></a>

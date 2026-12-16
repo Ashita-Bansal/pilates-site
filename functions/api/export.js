@@ -1,6 +1,6 @@
 // GET /api/export?token=... — downloads every sign-up as CSV. EXPORT_TOKEN is a secret set in Cloudflare.
 const COLS = ["created_at", "name", "email", "phone", "city", "experience", "price", "country",
-  "utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "fbclid", "page"];
+  "utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "fbclid", "page", "source_form", "updated_at"];
 
 export async function onRequestGet({ request, env }) {
   const token = new URL(request.url).searchParams.get("token") || "";
