@@ -16,8 +16,9 @@ echo "EXPORT_TOKEN=local-test-token" > .dev.vars
 npx wrangler pages dev
 ```
 
-## Deploy
+## Hosting
 
-```sh
-npx wrangler pages deploy
-```
+- **Page:** GitHub Pages at https://wardrobery.com (www redirects). Every push that changes `public/` republishes it.
+- **Sign-up service:** Cloudflare Pages project `pilates-site` (https://pilates-site-76o.pages.dev). After changing `functions/`, run `npx wrangler pages deploy`.
+- **DNS (Cloudflare, DNS only):** four A records for `@` → 185.199.108–111.153, CNAME `www` → ashita-bansal.github.io.
+- **Moving to the brand's own domain later:** add the same records on the new domain, change the custom domain in the repo's Pages settings, and add the new address to `ORIGINS` in `functions/api/signup.js`.
