@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=202612161136">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='none' stroke='%23c9867a' stroke-width='12'/></svg>">
 </head>
 <body>
@@ -36,7 +36,7 @@
         <h1>Your studio,<br><em>in a box.</em></h1>
         <p class="lead">A Pilates kit and a 21-day video plan that tells you exactly what to do each day. Twenty minutes, your living room, no class timings.</p>
 
-        <form id="quick" class="quick" novalidate>
+        <form id="quick" class="quick" method="post" action="#join" novalidate>
           <label class="sr-only" for="quick-email">Email address</label>
           <input id="quick-email" name="email" type="email" autocomplete="email" placeholder="Your email" required maxlength="120">
           <input class="hp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -146,7 +146,7 @@
         <p class="fine">Free to join. No payment now. Leave whenever you like.</p>
       </div>
 
-      <form id="signup" class="form" novalidate>
+      <form id="signup" class="form" method="post" action="#join" novalidate>
         <p class="form-title" data-new="Reserve your spot" data-more="Help us shape your kit">Reserve your spot</p>
         <p class="form-sub" data-new="Takes 30 seconds." data-more="All optional. It tells us what to make.">Takes 30 seconds.</p>
         <label class="f-email">Email<input name="email" type="email" autocomplete="email" required maxlength="120"></label>
@@ -197,6 +197,6 @@
     <p class="credits">Lifestyle photos from Unsplash by Margaret Young, Kari Shea, Dina Badamshina, Tuaans, Amine Ben Mohamed, Wan San Yip, Kelly Sikkema, Stan Georgiev and Abigail Ybarra. Kit photos coming soon.</p>
   </footer>
 
-  <script src="main.js" defer></script>
+  <script src="main.js?v=202612161136" defer></script>
 </body>
 </html>
