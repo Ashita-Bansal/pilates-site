@@ -36,27 +36,8 @@
           <li>Delivered across India</li>
         </ul>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <svg viewBox="0 0 420 420" class="kit">
-          <circle cx="210" cy="210" r="190" fill="#f3e4dc"/>
-          <!-- rolled mat -->
-          <g transform="translate(70 250) rotate(-18)">
-            <rect x="0" y="0" width="210" height="62" rx="31" fill="#c9867a"/>
-            <ellipse cx="210" cy="31" rx="20" ry="31" fill="#b26f63"/>
-            <ellipse cx="210" cy="31" rx="11" ry="18" fill="#9e5f55"/>
-            <rect x="60" y="-2" width="12" height="66" rx="4" fill="#efd9cf"/>
-            <rect x="140" y="-2" width="12" height="66" rx="4" fill="#efd9cf"/>
-          </g>
-          <!-- ring -->
-          <circle cx="285" cy="150" r="72" fill="none" stroke="#8a9a7b" stroke-width="16"/>
-          <rect x="203" y="135" width="20" height="30" rx="8" fill="#6f7f62"/>
-          <rect x="347" y="135" width="20" height="30" rx="8" fill="#6f7f62"/>
-          <!-- ball -->
-          <circle cx="140" cy="160" r="52" fill="#e9c9bd"/>
-          <path d="M100 140 Q140 175 180 140" fill="none" stroke="#f7ebe5" stroke-width="5" stroke-linecap="round"/>
-          <!-- band -->
-          <path d="M250 300 C 300 250, 360 300, 330 340 C 300 380, 250 350, 250 300 Z" fill="none" stroke="#d9a441" stroke-width="10"/>
-        </svg>
+      <div class="hero-art">
+        <img class="photo photo-hero" src="images/hero.jpg" width="1600" height="1067" alt="Woman holding a Pilates boat pose on a mat in a bright room" fetchpriority="high">
       </div>
     </section>
 
@@ -67,6 +48,10 @@
     <section class="section" id="box">
       <p class="eyebrow">What's in the box</p>
       <h2>Everything you need. Nothing you don't.</h2>
+      <div class="photo-pair">
+        <img class="photo" src="images/flatlay.jpg" width="1600" height="1066" alt="Sage green mat with two cork blocks on a wooden floor" loading="lazy">
+        <img class="photo photo-tall" src="images/ring.jpg" width="1000" height="1500" alt="Hands holding a Pilates ring" loading="lazy">
+      </div>
       <div class="grid">
         <div class="card"><span class="dot" style="--c:#c9867a"></span><h3>Non-slip mat</h3><p>Thick, soft and easy on the knees. Rolls up behind the sofa.</p></div>
         <div class="card"><span class="dot" style="--c:#8a9a7b"></span><h3>Pilates ring</h3><p>The classic tool for inner thighs, arms and posture.</p></div>
@@ -82,6 +67,8 @@
       <p class="eyebrow">The 21-day plan</p>
       <h2>Open the box. Press play. That's it.</h2>
       <p class="lead center">Every kit comes with a day-by-day video plan. You never have to wonder what to do next.</p>
+      <div class="plan-body">
+      <img class="photo photo-tall" src="images/laptop.jpg" width="1000" height="1500" alt="Woman on a mat following a workout video on her laptop" loading="lazy">
       <div class="weeks">
         <div class="week">
           <span class="wk">Week 1</span>
@@ -99,10 +86,12 @@
           <ul><li>Full-body flows</li><li>Longer holds, smoother moves</li><li>Your day-21 routine to keep</li><li>…</li></ul>
         </div>
       </div>
+      </div>
     </section>
 
     <section class="section join" id="join">
       <div class="join-copy">
+        <img class="photo photo-join" src="images/stretch.jpg" width="1600" height="1066" alt="Woman stretching on a mat at home in warm evening light" loading="lazy">
         <p class="eyebrow">Founding list</p>
         <h2>Be first in line.</h2>
         <p>The first kits will be a small batch. People on the founding list get:</p>
@@ -138,7 +127,7 @@
           </select>
         </label>
         <input class="hp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <label class="check"><input type="checkbox" name="consent" required> I agree to be contacted about the launch by email or WhatsApp, as set out in the <a href="privacy.html">privacy notice</a>.</label>
+        <label class="check"><input type="checkbox" name="consent" required><span>I agree to be contacted about the launch by email or WhatsApp, as set out in the <a href="privacy.html">privacy notice</a>.</span></label>
         <button class="btn" type="submit">Reserve my spot</button>
         <p class="msg" role="status" aria-live="polite"></p>
       </form>
@@ -157,6 +146,7 @@
   <footer class="footer">
     <a class="logo" href="./">Mat <em>&amp;</em> Muse</a>
     <p>Pilates at home, made in India. · <a href="privacy.html">Privacy</a></p>
+    <p class="credits">Lifestyle photos from Unsplash by Margaret Young, Samantha Sheppard, Amine Ben Mohamed, Kari Shea and Dina Badamshina. Kit photos coming soon.</p>
   </footer>
 
   <script src="main.js" defer></script>
