@@ -1,0 +1,8 @@
+name = "pilates-site"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-01"
+
+# KV namespace that stores sign-ups. The id is filled in after `wrangler kv namespace create SIGNUPS`.
+[[kv_namespaces]]
+binding = "SIGNUPS"
+id = "REPLACE_WITH_KV_ID"
