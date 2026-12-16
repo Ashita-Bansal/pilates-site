@@ -1,6 +1,6 @@
 # Pilates pre-order site
 
-Waitlist page for the Pilates-at-home kit. **Mat & Muse** is a working name: change it in `public/index.html` and `public/privacy.html`.
+Waitlist page for the Pilates-at-home kit. Brand: **Saanjh Pilates** (saanjhpilates.com / .in were unregistered on 2026-12-16).
 Temporarily served on wardrobery.com; it moves to its own domain later.
 
 - Static page: `public/` (index, styles, script, privacy)
